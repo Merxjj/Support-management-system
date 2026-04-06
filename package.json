@@ -1,0 +1,13 @@
+{
+  "name": "support-mgmt-system",
+  "version": "1.0.0",
+  "description": "Full-stack Resource Management System",
+  "scripts": {
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
